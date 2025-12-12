@@ -1,0 +1,493 @@
+
+
+
+<!DOCTYPE html>
+
+
+<html>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<body style="background-color:#4FB47D;">
+<head>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+ <link rel="stylesheet" href="../../CSS Files/44.css">
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+.navbar {
+  overflow: hidden;
+  background-color: black;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.navbar a {
+  float: left;
+  font-size: 16px;
+  color: yellow;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+.dropdown {
+  float: left;
+  overflow: hidden;
+}
+
+.dropdown .dropbtn {
+  font-size: 16px;  
+  border: none;
+  outline: none;
+  color: white;
+  padding: 14px 16px;
+  background-color: green;
+  font: inherit;
+  margin: 0;
+}
+
+.navbar a:hover, .dropdown:hover .dropbtn {
+  background-color: white;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #4FB47D;
+  width: 100%;
+  left: 0;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  z-index: 1;
+}
+
+.dropdown-content .header {
+  background: green;
+  padding: 16px;
+  color: white;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+/* Create three equal columns that floats next to each other */
+.column {
+  float: left;
+  width: 33.33%;
+  padding: 10px;
+  background-color: #4FB47D;
+  height: 250px;
+}
+
+.column a {
+  float: none;
+  color: black;
+  padding: 16px;
+  text-decoration: none;
+  display: block;
+  text-align: left;
+}
+
+.column a:hover {
+  background-color:#4FB47D;
+}
+
+/* Clear floats after the columns */
+.row:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+/* Responsive layout - makes the three columns stack on top of each other instead of next to each other */
+@media screen and (max-width: 600px) {
+  .column {
+    width: 100%;
+    height: auto;
+  }
+}
+
+  
+
+
+footer{
+background-color: black;
+}
+
+.footercontainer{
+width:100%;
+padding:70px 30px 20px;
+}
+
+.socialicons{
+display:flex;
+justify-content:center;
+}
+
+.socialicons a{
+text-decoration:none;
+padding:10px;
+background-color:white;
+margin:10px;
+border-radius:50%;
+}
+
+.socialicons a i{
+font-size:2em;
+color: black;
+opacity:0.9;
+}
+
+.socialicons a:hover{
+background-color:#111;
+transition:0.5;
+}
+
+.socialicons a:hover i{
+color:white;
+transitin:0.5s;
+}
+
+.footerNav ul{
+display:flex;
+justify-content:center;
+list-style-type:nondisc;
+}
+
+.footerNav ul li a{
+color:white;
+margin:20px;
+text-decoration:none;
+font-size:1.3em:
+opacity:0.7;
+transition:0.5s;
+}
+
+.footerNav ul li a:hover{
+opacity:1;
+}
+
+.footerBottom{
+background-color:#000;
+padding:20px;
+text-align:center;
+}
+
+.footerBottom {
+color: #fff;
+}
+
+.designer{
+opacity:0.7;
+text-transform:uppercase;
+letter-spacing:1px;
+font-weight:400;
+margin:0px 5px;
+}
+
+@media (max-width:700px){
+.footerNav ul{
+flex-direction:column;
+}
+.footerNav ul li{
+width:100px;
+text-align:center;
+margin:10px;
+}
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</style>
+</head>
+<body style="background-color:white;">
+
+<div class="navbar">
+ 
+  <a href="project1.html">Home</a>
+
+  
+  
+    
+
+  <div class="dropdown">
+    <button class="dropbtn">Categories
+      <i class="fa fa-caret-down"></i>
+    </button>
+    <div class="dropdown-content">
+      <div class="header">
+        <h2>Our Products</h2>
+      </div>   
+      <div class="row">
+        <div class="column">
+          <h3>VEGITABLES</h3>
+	<h4>leafy green </h4>
+	<h4>cruciferous </h4>
+	<h4>marrow </h4>
+	<h4>root </h4>
+	<h4>edible plant stem</h4>
+	<h4>allium </h4>
+         
+        </div>
+        <div class="column">
+          <h3>FRUITS</h3>
+          <h4>Berry</h4>
+          <h4>Citrus</h4>
+          <h4>Multiple fruits</h4>
+          <h4>Nuts</h4>
+          <h4>Grape fruits</h4>
+          <h4>Aggregate fruit</h4>
+        </div>
+	
+        <div class="column">
+          <h3>MEAT</h3>
+          <h4>Lean meats </h4>
+          <h4>Poultry </h4>
+          <h4>Fish and seafood</h4>
+        </div>
+	<div class="column">
+          <h3>
+</h3>
+          
+        </div>
+        <div class="column">
+         
+        </div>
+      </div>
+    </div>
+  </div> 
+
+
+  <a href="555.html">Payment</a>
+  <a href="555.html">Contact Us</a>
+
+  <a href="555.html">About us</a>
+</div>
+
+
+
+
+<center><h2>Citrus</h2></center>
+
+
+
+<section class="items">
+<div class="item">
+<img src="../../Images/lemon.jpg" width="20%" height="30%">
+<h1>
+
+<h1>Lemon</h1>
+<a href="Ash%20Basic%20Crew%20Neck%20Crop%20Top.html">
+<button>Add to card</button></a>
+</h1>
+</div>
+
+<div class="item">
+<img src="../../Images/orange.jpg" width="50%" height="80%">
+<h1>
+<h1>Sweet orange</h1>
+<a href="gggh.html">
+<button>Add to card</button></a>
+</h1>
+</div>
+
+<div class="item">
+<img src="../../Images/keylemon.jpg" width="20%" height="30%">
+<h1>
+<h1>Key lime</h1>
+<a href="crop%20top%20peach%20.html">
+<button>Add to card</button></a>
+</h1>
+</div>
+
+
+
+</div>
+
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</div>
+</div>
+
+
+
+</center>
+
+
+<footer style="background-color:black; ">
+
+<div class="footercontainer">
+<div class="socialicons">
+<a href=""><i class="fa-brands fa-facebook"></i></a>
+<a href=""><i class="fa-brands fa-instagram"></i></a>
+<a href=""><i class="fa-brands fa-twitter"></i></a>
+<a href=""><i class="fa-brands fa-google-plus"></i></a>
+<a href=""><i class="fa-brands fa-youtube"></i></a>
+</div>
+<br>
+<br>
+<br>
+<div class="footerNav">
+<ul>
+<li><a href="file:///C:/Users/sandu/Desktop/project02/restaurant.html">Home</a></li>
+<li><a href="">News</a></li>
+<li><a href="">About</a></li>
+<li><a href="">Contact Us</a></li>
+
+</ul>
+</div>
+</div class="footerBottom">
+<P>Copyright @copy;2022; Designed by<span> uththara</span></p>
+</div>
+</div>
+
+
+
+</footer>
+
+
+</body>
+
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 

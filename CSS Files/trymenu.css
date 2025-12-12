@@ -1,0 +1,247 @@
+a {
+  text-decoration: none;
+  display: inline-block;
+  padding: 8px 16px;
+}
+
+a:hover {
+  background-color: #fff;
+  color: black;
+}
+
+.previous {
+  background-color:#adad85;
+  color: black;
+}
+
+.next {
+  background-color: #adad85;
+  color: black;
+}
+
+
+
+
+.buttonp {
+  background-color: #ddd;
+  border: none;
+  color: black;
+  padding: 10px 20px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  margin: 4px 2px;
+  cursor: pointer;
+  border-radius: 16px;
+}
+
+.buttonp:hover {
+  background-color: #f1f1f1;
+}
+
+.buttonp:active:after {
+  padding: 0;
+  margin: 0;
+  opacity: 1;
+  transition: 0s
+}
+
+
+* {box-sizing: border-box}
+
+/* Set height of body and the document to 100% */
+body, html {
+  height: 100%;
+  margin: 0;
+  font-family: Arial;
+}
+
+/* Style tab links */
+.tablink {
+  background-color: #555;
+  color: white;
+  float: left;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  padding: 14px 16px;
+  font-size: 17px;
+  width: 11.1%;
+}
+
+.tablink:hover {
+  background-color: #777;
+}
+
+/* Style the tab content (and add height:100% for full page content) */
+.tabcontent :RICE {
+  color: white;
+  display: none;
+  padding: 100px 20px;
+  height: 240%;
+}
+
+.tabcontent: KOTTU {
+  color: white;
+  display: none;
+  padding: 100px 20px;
+  height: 100%;
+}
+
+#RICE {background-color: orange;}
+#KOTTU {background-color: orange;}
+#NOODLES {background-color: orange;}
+#PASTA {background-color: orange;}
+#BURGERS {background-color: orange;}
+#PIZZA {background-color: orange;}
+#SOUP {background-color: orange;}
+#BEVARAGES {background-color: orange;}
+#DESSERTS {background-color: orange;}
+
+
+
+
+
+p1 {
+  -webkit-text-stroke-width: 2px;
+  -webkit-text-stroke-color: #fff;
+   
+}
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.topnav {
+  overflow: hidden;
+  background-color: black;
+}
+
+.topnav a {
+  float: right;
+  display: block;
+  color: yellow;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-size: 17px;
+}
+
+.topnav a:hover {
+  background-color:white;
+  color: black;
+}
+
+.topnav a.active {
+  background-color: white;
+  color: black;
+}
+
+.topnav .icon {
+  display: none;
+}
+
+@media screen and (max-width: 600px) {
+  .topnav a:not(:first-child) {display: none;}
+  .topnav a.icon {
+    float: right;
+    display: block;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .topnav.responsive {position: relative;}
+  .topnav.responsive .icon {
+    position: absolute;
+    right: 0;
+    top: 0;
+  }
+  .topnav.responsive a {
+    float: none;
+    display: block;
+    text-align: left;
+  }
+}
+
+.button {
+  padding: 15px 25px;
+  font-size: 24px;
+  text-align: center;
+  cursor: pointer;
+  outline: none;
+  color: black;
+  background-color: #fff ;
+  border: none;
+  border-radius: 15px;
+  box-shadow: 0 9px #999;
+}
+
+.button:hover {background-color:white}
+
+.button:active {
+  background-color: #3e8e41;
+  box-shadow: 0 5px #666;
+  transform: translateY(4px);
+}
+
+body {
+  background-image: url('image-of-wooden-table-in-front-of-abstract-blurred-background-of-resturant-lights-wood-table-top-on-blur-of-lighting-in-night-cafe-restaurant-background-selective-focus-generative-ai-photo.jpg');
+  background-repeat: no-repeat;
+  background-attachment: fixed; 
+  background-size: 100% 100%;
+}
+
+.items{
+display: grid;
+grid-template-columns: repeat(4,1fr);
+padding: 30px 20px;
+grid-column-gap:20px;
+grid-row-gap:40px;
+}
+
+.item img{
+width:100%;
+height:300px;
+object-fit:cover;
+cursor:pointer;
+transition: 0.2s ease;
+}
+
+.item img:hover{
+transform: scale(1.04);
+}
+
+.item h1{
+padding:px;
+text-align:center;
+}
+
+.item button{
+padding:5px 30px;
+border:none;
+outline:none;
+background-color:red;
+color:white;
+cursor:pointer;
+border-radius:4px;
+font-size:20px;
+display:block;
+margin:0 auto;
+transition:0.2s all;
+}
+
+.item button:hover{
+transform: scale(1.08);
+}
+
+@media screen and (max-width:1000px){
+.items{
+grid-template-columns:repeat(2,1fr);
+}
+}
+
+@media screen and (max-width:768px){
+.items{
+grid-template-columns:repeat(1,1fr);
+}
+}
